@@ -1,0 +1,24 @@
+.plane {
+    position: absolute;
+    left: 0;
+    width: 300px;
+    transform: scaleX(-1);
+}
+
+.box {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 100px;
+    width: 150px;
+}
+
+
+.box-active {
+    display: block;
+}
+
+.sub {
+    position: absolute;
+    top: 300px;
+}
